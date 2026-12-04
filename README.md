@@ -57,7 +57,7 @@ Then author the step and the assertion:
   declared `StepContract`), `provider.go` (the step + verb dispatch),
   `helm.go`, `schema/helm.cue`, `params/cue_types_gen.go`, `cmd/serve/main.go`.
 - `charly.yml` — the root project manifest (`discover: candy`).
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 
 ## Related
 
