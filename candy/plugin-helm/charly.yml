@@ -1,7 +1,7 @@
 plugin-helm:
     candy:
         description: |-
-            OUT-OF-TREE charly plugin owning the helm words (Factory Unit 1): the
+            OUT-OF-TREE charly plugin owning the helm words: the
             `step:helm-release` install step (a plugin-contributed `external:helm-release`
             install-step KIND, F3 — its OPAQUE Payload is the #HelmReleaseStep def, carried
             through the InstallPlan IR and validated against this plugin's served schema at

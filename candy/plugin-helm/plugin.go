@@ -1,5 +1,5 @@
 // Package helm is the charly plugin serving the `step:helm-release` install step and
-// the `verb:helm` check verb (the helm words, Factory Unit 1) — an importable root
+// the `verb:helm` check verb (the helm words) — an importable root
 // package + its own go.mod, host-built and served OUT-OF-PROCESS over go-plugin gRPC
 // via the charly plugin SDK (github.com/opencharly/sdk), exactly like plugin-kube /
 // plugin-wl. It owns NO Kubernetes client library: every operation shells out to the

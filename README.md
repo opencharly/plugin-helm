@@ -1,7 +1,7 @@
 # plugin-helm
 
-The helm words for OpenCharly (Factory Unit 1) — the `step:helm-release` install
-step and the `verb:helm` release-status check verb.
+The helm words for OpenCharly — the `step:helm-release` install step and the
+`verb:helm` release-status check verb.
 
 The plugin owns **no** Kubernetes client library: every operation shells out to
 the venue's `helm` binary over the host's live `DeployExecutor` reverse channel,
