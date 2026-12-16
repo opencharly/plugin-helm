@@ -1,5 +1,5 @@
 // schema/helm.cue — the SELF-CONTAINED CUE defs for the `step:helm-release` install
-// step and the `verb:helm` check verb (the helm words, Factory Unit 1). Ships over
+// step and the `verb:helm` check verb (the helm words). Ships over
 // Describe (schema_cue) + drives the generated Go params; references NO base def so
 // it compiles standalone (BuildCapabilities compiles it alone, failing loudly if
 // broken) AND splices onto the base (base ++ plugin is a def-name collision check,
